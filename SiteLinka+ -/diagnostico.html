@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#001232">
+    <title>Diagnóstico Linka+</title>
+
+    <link rel="icon" type="image/svg+xml" href="./img/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/diagnostico.css">
+</head>
+
+<body>
+    <!-- Cole a seção #diagnostico-linka, seus estilos e o script antes do cadastro existente. -->
+    <header class="header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">
+                <img src="./img/Group 17.png" alt="Logo Linka+">
+            </a>
+
+            <nav class="navigation" aria-label="Navegação principal">
+                <a href="index.html#sobre">SOBRE A LINKA+</a>
+                <a href="index.html#solucoes">SOLUÇÕES</a>
+                <a href="index.html#contato">CONTATO</a>
+                <a href="index.html#blog">BLOG</a>
+            </nav>
+        </div>
+    </header>
+    <section aria-label="Diagnóstico interativo Linka+" class="diagnostico-linka" id="diagnostico-linka">
+        <div class="linka-wrap">
+            <div class="linka-intro">
+                <div class="intro-head">
+
+                    <div class="intro-tag"><span aria-hidden="true" class="intro-tag-dot"></span> DIAGNÓSTICO</div>
+                    <h1>Seu próximo passo começa <span>aqui.</span></h1>
+                    <p class="lead">8 perguntas para conhecer melhor a tecnologia da sua empresa.</p>
+                    <p class="quick-meta"><span>02 min</span><span aria-hidden="true" class="meta-dot"></span><span>08
+                            perguntas</span></p>
+                </div>
+                <div class="intro-journey">
+                    <p class="areas-title">SUA JORNADA <span>01 — 04</span></p>
+                    <nav aria-label="Etapas do diagnóstico" class="areas" id="stage-nav"></nav>
+                </div>
+            </div>
+            <div class="card" id="quiz-card">
+                <div class="question-view" id="question-view">
+                    <div class="card-top">
+                        <div aria-hidden="true" class="card-symbol">?</div>
+                        <div class="card-top-text">
+                            <div class="stage-label" id="stage-label">ETAPA 1 DE 4</div>
+                            <div class="stage-name" id="stage-name">Conectividade</div>
+                        </div><span class="count" id="question-counter">01 / 08</span>
+                    </div>
+                    <div aria-label="Progresso do diagnóstico" aria-valuemax="8" aria-valuemin="0" aria-valuenow="1"
+                        class="progress" id="progress" role="progressbar">
+                        <div class="progress-fill" id="progress-fill"></div>
+                    </div>
+                    <p class="question-num" id="question-num">PERGUNTA 01</p>
+                    <h2 aria-live="polite" class="question-text" id="question-text" tabindex="-1">Sua empresa enfrenta
+                        falhas de conexão durante o expediente?</h2>
+                    <div class="answer-grid"><button class="answer answer--yes" id="answer-yes" type="button"><span
+                                class="answer-ico">✓</span>Sim</button><button class="answer answer--no" id="answer-no"
+                            type="button"><span class="answer-ico">×</span>Não</button></div>
+                    <div class="card-foot"><button class="back" id="back" type="button">←  Voltar</button><span>Uma
+                            pergunta por vez</span></div>
+                </div>
+                <div aria-live="polite" class="result-view" hidden="" id="result-view">
+                    <div class="card-top">
+                        <div aria-hidden="true" class="card-symbol">✓</div>
+                        <div class="card-top-text">
+                            <div class="stage-label">DIAGNÓSTICO CONCLUÍDO</div>
+                            <div class="stage-name">Seu panorama Linka+</div>
+                        </div><span class="count">08 / 08</span>
+                    </div>
+                    <h2 class="result-title" id="result-heading" tabindex="-1">O que suas respostas mostram</h2>
+                    <p class="result-note">Um olhar simples sobre o que já funciona e o que vale melhorar na sua
+                        empresa.</p>
+                    <div class="result-groups" id="result-groups"></div>
+                    <p class="result-disclaimer">Este é um primeiro panorama. Uma conversa técnica ajuda a entender
+                        melhor cada ponto.</p>
+                    <div class="result-actions"><a class="result-cta"
+                            href="index.html#contato">Solicitar avaliação especializada ↗</a><button
+                            class="reset" id="reset" type="button">Refazer</button></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Espaço de integração na demonstração: no site real, o cadastro existente deve ter id="cadastro". -->
+    <footer class="diagnostic-footer">
+        <div class="diagnostic-footer-container">
+            <div class="diagnostic-footer-brand">
+                <img src="./img/Group 17.png" alt="Linka+">
+                <p>Conectividade, segurança e tecnologia<br>para empresas que não podem parar.</p>
+            </div>
+
+            <div class="diagnostic-footer-column">
+                <h3>SOLUÇÕES</h3>
+                <a href="index.html#solucoes">Cibersegurança</a>
+                <a href="index.html#solucoes">Conectividade</a>
+                <a href="index.html#solucoes">Cloud</a>
+            </div>
+
+            <nav class="diagnostic-footer-column" aria-label="Navegação do rodapé">
+                <h3>NAVEGAÇÃO</h3>
+                <a href="index.html">Início</a>
+                <a href="index.html#sobre">Sobre a Linka+</a>
+                <a href="index.html#solucoes">Soluções</a>
+                <a href="index.html#blog">Blog</a>
+                <a href="index.html#contato">Contato</a>
+            </nav>
+
+            <div class="diagnostic-footer-contact">
+                <h3>VAMOS CONVERSAR?</h3>
+                <p>Sua empresa precisa de uma<br>solução sob medida?</p>
+                <a class="diagnostic-footer-button" href="index.html#contato">FALE COM A LINKA+ <span>→</span></a>
+                <small>Atendimento para empresas</small>
+            </div>
+        </div>
+
+        <div class="diagnostic-footer-bottom">
+            <div class="diagnostic-footer-bottom-inner">
+                <p>© 2026 Linka+. Todos os direitos reservados.</p>
+                <div>
+                    <a href="#">Política de Privacidade</a>
+                    <span></span>
+                    <a href="#">Termos de Uso</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="./js/quiz.js" defer></script>
+</body>
+
+</html>
