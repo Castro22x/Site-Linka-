@@ -45,11 +45,20 @@ a {
 /* Cabecalho: marca, navegacao e chamada para diagnostico. */
 .header {
     width: 100%;
-    height: var(--header-height);
+    height: calc(var(--header-height) + 12px);
     background: var(--color-background);
     color: var(--color-white);
-    position: relative;
-    z-index: 10;
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    padding-top: 12px;
+    transition: background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.header.is-scrolled {
+    background: var(--color-white);
+    color: var(--color-text);
+    box-shadow: 0 8px 24px rgba(0, 17, 45, 0.1);
 }
 
 .header::after {
@@ -65,6 +74,13 @@ a {
             var(--color-blue-bright) 50%,
             var(--color-blue-border) 75%,
             transparent 100%);
+    background-size: 200% 100%;
+    animation: blue-line-flow 4s linear infinite;
+}
+
+.header.is-scrolled::after {
+    height: 1px;
+    background: rgba(0, 17, 45, 0.1);
 }
 
 .header-content {
@@ -114,10 +130,6 @@ a {
     transform: scaleX(0);
     transform-origin: left;
     transition: transform 0.3s ease;
-}
-
-.navigation a:hover {
-    color: var(--color-white);
 }
 
 .navigation a:hover::after {
@@ -644,7 +656,7 @@ a {
 /* ----------------Fedback clientes------------------ */
 
 .structuree h2 {
-    padding-top: 200px;
+    padding-top: 100px;
     color: var(--color-blue);
     font-size: 44px;
     line-height: 1.28;
@@ -661,10 +673,16 @@ a {
     overflow: hidden;
 }
 
+.feedback-stage {
+    position: relative;
+    width: min(100%, 1340px);
+    margin: 0 auto 60px;
+}
+
 .carrossel {
-    width: 100%;
+    width: calc(100% - 100px);
     overflow: hidden;
-    padding-inline: max(6vw, calc((100vw - 1240px) / 2));
+    margin: 0 auto;
 }
 
 .carrosel-track {
@@ -675,17 +693,23 @@ a {
 }
 
 .carrosel-track img {
-    width: min(88vw, 1240px);
+    width: min(calc(100vw - 100px), 1240px);
     height: auto;
     flex-shrink: 0;
     object-fit: contain;
 }
 
 .feedback-controls {
+    position: absolute;
+    inset: 50px 0;
     display: flex;
-    justify-content: center;
-    gap: 12px;
-    margin: 28px 0 60px;
+    align-items: center;
+    justify-content: space-between;
+    pointer-events: none;
+}
+
+.feedback-controls button {
+    pointer-events: auto;
 }
 
 .feedback-controls button {
@@ -866,7 +890,7 @@ a {
 
 @media (max-width: 560px) {
     .header {
-        height: var(--header-height);
+        height: calc(var(--header-height) + 12px);
     }
 
     .header-content {
@@ -1145,6 +1169,8 @@ a {
         #0084ff 50%,
         #0878dc 82%,
         transparent 100%);
+    background-size: 200% 100%;
+    animation: blue-line-flow 4s linear infinite;
 }
 
 .footer-container {
@@ -1415,4 +1441,15 @@ a {
 .footer-bottom a:active {
     color: #8794aa;
     text-decoration: none;
+}
+
+/* Animação das linhas degradê azuis */
+@keyframes blue-line-flow {
+    from {
+        background-position: 100% 0;
+    }
+
+    to {
+        background-position: -100% 0;
+    }
 }

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Camada_1" data-name="Camada 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 456.84 140.34">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        isolation: isolate;
+      }
+
+      .cls-3 {
+        fill: #fff;
+      }
+
+      .cls-2 {
+        fill: #2d64ad;
+        font-family: ArialRoundedMTBold, 'Arial Rounded MT Bold';
+        font-size: 63.7px;
+      }
+    </style>
+  </defs>
+  <g class="cls-1">
+    <g class="cls-1">
+      <text class="cls-2" transform="translate(419.7 55.04)"><tspan x="0" y="0">+</tspan></text>
+    </g>
+  </g>
+  <path class="cls-3" d="M84.5,121.54v18.3h-52c-5.1,0-10-1.2-14.4-3.4-6.4-3.2-11.7-8.5-14.8-14.9-2.1-4.4-3.3-9.2-3.3-14.3V37.34h18.3v71.6c.9,6.4,6,11.6,12.4,12.4l53.7.2h.1Z"/>
+  <path class="cls-3" d="M92.5,139.64V37.24h18.3v102.5h-18.3v-.1Z"/>
+  <path class="cls-3" d="M221.3,37.34v102.5l-18.3-14.1-65.9-50.8v64.8h-18.3V37.64l18.3,14,65.9,50.8V37.24l18.3.2v-.1Z"/>
+  <path class="cls-3" d="M287.4,78.34l44.4,61.3h-22.5l-35.4-48.9-25.9,23.6v25.3h-18.3V37.24h18.3v52.4l15.1-13.8,13.6-12.5,28.5-26.2h27.1l-44.8,41.1h0l-.1.1Z"/>
+  <path class="cls-3" d="M417.7,139.94l-19.2-.6-.2-18.1-.2-41.6-42.6,38.2-25.2,22.2-11.5-15.5,18.5-16.3,79.5-71.2.6,64.8v38.2h.2l.1-.1Z"/>
+  <rect class="cls-3" x="398.4" y="123.64" width="28.1" height="16.7"/>
+</svg>

@@ -1,0 +1,276 @@
+@import url("./ciber.css");
+
+/* Tema verde aplicado somente ao cabeçalho e ao rodapé. */
+.connectivity-page {
+    --connectivity-green: #79ca00;
+    --connectivity-green-dark: #4f8f00;
+}
+
+.connectivity-page .header {
+    background: var(--connectivity-green);
+    transition: background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.connectivity-page .header::after {
+    animation: connectivity-line-flow 4s linear infinite;
+}
+
+.connectivity-page .header.is-scrolled {
+    background: var(--white);
+    box-shadow: 0 8px 24px rgba(121, 202, 0, 0.16);
+}
+
+.connectivity-page .header.is-scrolled::after {
+    animation: none;
+}
+
+.connectivity-page .header.is-scrolled .navigation a[aria-current="page"]::after {
+    background: #f47b20 !important;
+}
+
+.connectivity-page .navigation a {
+    transition: color 0.2s ease;
+}
+
+.connectivity-page .navigation a::after {
+    height: 4px;
+    background: #ffb469;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.25s ease;
+}
+
+.connectivity-page .navigation a:hover::after,
+.connectivity-page .navigation a:focus-visible::after {
+    background: #ffc58f;
+    transform: scaleX(1);
+}
+
+.connectivity-page .navigation a[aria-current="page"]::after,
+.connectivity-page .header.is-scrolled .navigation a[aria-current="page"]::after {
+    background: #ffb469;
+    transform: scaleX(1);
+}
+
+/* Menu: linha branca no hover e fixa em SOLUÇÕES */
+.connectivity-page .navigation a::after,
+.connectivity-page .header.is-scrolled .navigation a::after {
+    background: var(--white) !important;
+    transform: scaleX(0);
+}
+
+.connectivity-page .navigation a:hover::after,
+.connectivity-page .navigation a:focus-visible::after,
+.connectivity-page .header.is-scrolled .navigation a:hover::after,
+.connectivity-page .header.is-scrolled .navigation a:focus-visible::after {
+    background: var(--white) !important;
+    transform: scaleX(1);
+}
+
+.connectivity-page .navigation a[aria-current="page"]::after,
+.connectivity-page .header.is-scrolled .navigation a[aria-current="page"]::after {
+    background: var(--white) !important;
+    transform: scaleX(1);
+}
+
+.connectivity-page .btn-diagnostico,
+.connectivity-page .footer-button {
+    background: var(--connectivity-green-dark);
+    color: var(--white);
+    transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.connectivity-page .btn-diagnostico:hover,
+.connectivity-page .footer-button:hover {
+    border-color: #3e7500;
+    background: #3e7500;
+    color: var(--white);
+    transform: translateY(-2px);
+}
+
+.connectivity-page .side-cta a span {
+    transition: transform 0.2s ease;
+}
+
+.connectivity-page .side-cta a:hover span {
+    transform: translateX(4px);
+}
+
+/* Detalhes verdes em todos os destaques da página */
+.connectivity-page .side-cta > span,
+.connectivity-page .bottom-banner > div > span,
+.connectivity-page .side-cta a span,
+.connectivity-page .bottom-banner a b,
+.connectivity-page .graphic-icon,
+.connectivity-page .graphic-icon b,
+.connectivity-page .graphic-list li::before,
+.connectivity-page .tip-icon,
+.connectivity-page .popular h2 > span,
+.connectivity-page .popular-item:nth-of-type(2) .popular-copy small,
+.connectivity-page .popular-item:nth-of-type(3) .popular-copy small {
+    color: var(--connectivity-green-dark);
+}
+
+.connectivity-page .popular-item:nth-of-type(1) .popular-copy small {
+    color: #f47b20;
+}
+
+.connectivity-page .popular-item:nth-of-type(2) .popular-copy small {
+    color: #7b3ff2;
+}
+
+.connectivity-page .popular-item:nth-of-type(3) .popular-copy small {
+    color: var(--connectivity-green-dark);
+}
+
+.connectivity-page .popular h2 > span {
+    background: var(--connectivity-green);
+}
+
+.connectivity-page .info-graphic {
+    border-color: var(--connectivity-green);
+    background: linear-gradient(135deg, rgba(121, 202, 0, 0.12), #ffffff);
+}
+
+.connectivity-page .graphic-list li::before {
+    background: rgba(121, 202, 0, 0.16);
+}
+
+.connectivity-page .tip-icon {
+    width: 48px;
+    height: 48px;
+    border: 1px solid #e5eaf1;
+    border-radius: 14px;
+    background: #f3f5f7;
+    color: var(--connectivity-green-dark);
+    box-shadow: inset 0 0 0 1px rgba(21, 35, 58, 0.04), 0 4px 10px rgba(21, 35, 58, 0.05);
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.connectivity-page .tip-card:hover .tip-icon {
+    border-color: rgba(121, 202, 0, 0.28);
+    background: rgba(121, 202, 0, 0.18);
+    color: var(--connectivity-green-dark);
+    box-shadow: 0 6px 14px rgba(79, 143, 0, 0.12);
+    transform: translateY(-2px);
+}
+
+.connectivity-page .tip-card {
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.connectivity-page .tip-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--connectivity-green);
+    box-shadow: 0 12px 28px rgba(79, 143, 0, 0.12);
+}
+
+.connectivity-page .bottom-banner {
+    background:
+        radial-gradient(circle at 85% 50%, rgba(121, 202, 0, 0.24), transparent 30%),
+        var(--navy);
+}
+
+.connectivity-page .bottom-banner a:hover {
+    border-color: var(--connectivity-green);
+    background: var(--connectivity-green);
+}
+
+.connectivity-page .bottom-banner a b,
+.connectivity-page .bottom-banner a:hover b {
+    color: #ffffff !important;
+}
+
+.connectivity-page .footer {
+    background: var(--connectivity-green);
+    color: var(--white);
+    position: relative;
+}
+
+.connectivity-page .footer::before {
+    animation: connectivity-line-flow 4s linear infinite;
+}
+
+.connectivity-page .footer .footer-column a,
+.connectivity-page .footer .footer-contact p,
+.connectivity-page .footer .footer-contact small,
+.connectivity-page .footer .footer-brand p,
+.connectivity-page .footer .footer-column h2,
+.connectivity-page .footer .footer-contact h2,
+.connectivity-page .footer .footer-bottom-container,
+.connectivity-page .footer .footer-bottom-container a {
+    color: var(--white);
+    transition: color 0.2s ease, opacity 0.2s ease;
+}
+
+.connectivity-page .footer-column a::after {
+    transition: transform 0.2s ease;
+}
+
+.connectivity-page .footer-column a:hover::after {
+    transform: scaleX(1);
+}
+
+.connectivity-page .footer-bottom {
+    border-top-color: rgba(255, 255, 255, 0.24);
+}
+
+.connectivity-page .tag {
+    border-color: var(--connectivity-green);
+    background: var(--connectivity-green);
+}
+
+.connectivity-page .meta i {
+    background: var(--connectivity-green);
+}
+
+/* Animações exclusivas da página de Conectividade */
+@keyframes connectivity-line-flow {
+    from {
+        background-position: 100% 0;
+    }
+
+    to {
+        background-position: -100% 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .connectivity-page .header::after,
+    .connectivity-page .footer::before {
+        animation: none;
+    }
+
+    .connectivity-page .article-hero-video {
+        display: none;
+    }
+}
+
+.connectivity-page .article-hero {
+    background:
+        linear-gradient(90deg, rgba(0, 17, 45, 0.96), rgba(0, 17, 45, 0.78) 58%, rgba(0, 17, 45, 0.46)),
+        radial-gradient(circle at 80% 30%, rgba(121, 202, 0, 0.3), transparent 38%),
+        var(--navy);
+}
+
+.connectivity-page .navigation a::after,
+.connectivity-page .navigation a:hover::after,
+.connectivity-page .navigation a:focus-visible::after,
+.connectivity-page .navigation a[aria-current="page"]::after,
+.connectivity-page .header.is-scrolled .navigation a::after,
+.connectivity-page .header.is-scrolled .navigation a:hover::after,
+.connectivity-page .header.is-scrolled .navigation a:focus-visible::after,
+.connectivity-page .header.is-scrolled .navigation a[aria-current="page"]::after {
+    background: var(--connectivity-green) !important;
+}
+
+.connectivity-page .header .navigation a::after {
+    background: var(--white) !important;
+}
+
+.connectivity-page .header .navigation a:hover::after,
+.connectivity-page .header .navigation a:focus-visible::after {
+    background: var(--white) !important;
+    transform: scaleX(1) !important;
+    opacity: 1;
+}
