@@ -1,0 +1,159 @@
+@import url("./ciber.css");
+
+.cloud-page {
+    --cloud-purple: #7942d8;
+    --cloud-purple-dark: #5522a8;
+    --cloud-purple-light: #d7c2ff;
+    --cloud-purple-soft: #f2ebff;
+}
+
+.cloud-page .header,
+.cloud-page .footer {
+    background: var(--cloud-purple);
+}
+
+.cloud-page .header.is-scrolled {
+    background: var(--white);
+    box-shadow: 0 8px 24px rgba(121, 66, 216, 0.16);
+}
+
+.cloud-page .header::after,
+.cloud-page .footer::before {
+    animation: security-line-flow 4s linear infinite;
+}
+
+.cloud-page .header.is-scrolled::after {
+    background: linear-gradient(90deg, transparent, var(--cloud-purple-light) 25%, var(--cloud-purple) 50%, var(--cloud-purple-light) 75%, transparent);
+    background-size: 200% 100%;
+    animation: security-line-flow 4s linear infinite;
+}
+
+.cloud-page .navigation a::after {
+    background: var(--white);
+}
+
+.cloud-page .navigation a:hover::after,
+.cloud-page .navigation a:focus-visible::after {
+    background: var(--white);
+    transform: scaleX(1);
+}
+
+.cloud-page .navigation a[aria-current="page"]::after {
+    transform: scaleX(1);
+}
+
+.cloud-page .header.is-scrolled .navigation a::after {
+    background: var(--cloud-purple);
+}
+
+.cloud-page .header.is-scrolled .navigation a:hover::after,
+.cloud-page .header.is-scrolled .navigation a:focus-visible::after,
+.cloud-page .header.is-scrolled .navigation a[aria-current="page"]::after {
+    background: var(--cloud-purple);
+    transform: scaleX(1);
+}
+
+.cloud-page .btn-diagnostico,
+.cloud-page .footer-button {
+    background: var(--cloud-purple-dark);
+}
+
+.cloud-page .btn-diagnostico:hover,
+.cloud-page .footer-button:hover {
+    border-color: #42177f;
+    background: #42177f;
+}
+
+.cloud-page .article-hero {
+    background:
+        linear-gradient(90deg, rgba(0, 17, 45, 0.91), rgba(0, 17, 45, 0.68) 58%, rgba(0, 17, 45, 0.34)),
+        url("../img/cloud.jpg") center 48% / cover no-repeat,
+        var(--navy);
+}
+
+.cloud-page .article-hero::before {
+    z-index: 1;
+    background: linear-gradient(90deg, rgba(0, 17, 45, 0.76), rgba(34, 13, 69, 0.38) 58%, rgba(0, 17, 45, 0.22));
+}
+
+.cloud-page .article-hero-video {
+    z-index: 0;
+}
+
+.cloud-page .hero-content {
+    z-index: 2;
+}
+
+.cloud-page .tag {
+    border-color: var(--cloud-purple);
+    background: var(--cloud-purple);
+}
+
+.cloud-page .meta i,
+.cloud-page .popular h2 > span {
+    background: var(--cloud-purple);
+}
+
+.cloud-page .side-cta > span,
+.cloud-page .bottom-banner > div > span,
+.cloud-page .side-cta .arrow-icon,
+.cloud-page .bottom-banner .arrow-icon,
+.cloud-page .graphic-icon,
+.cloud-page .graphic-icon b,
+.cloud-page .graphic-list li::before,
+.cloud-page .tip-icon,
+.cloud-page .popular-item:nth-of-type(3) .popular-copy small {
+    color: var(--cloud-purple-dark);
+}
+
+.cloud-page .popular-item:nth-of-type(1) .popular-copy small {
+    color: #b54708;
+}
+
+.cloud-page .popular-item:nth-of-type(2) .popular-copy small {
+    color: #4f8f00;
+}
+
+.cloud-page .info-graphic {
+    border-color: rgba(121, 66, 216, 0.34);
+    background: linear-gradient(135deg, var(--cloud-purple-soft), #ffffff);
+}
+
+.cloud-page .graphic-list li::before {
+    background: rgba(121, 66, 216, 0.13);
+}
+
+.cloud-page .tip-icon {
+    border: 1px solid rgba(121, 66, 216, 0.16);
+    background: var(--cloud-purple-soft);
+}
+
+.cloud-page .tip-card:hover {
+    border-color: var(--cloud-purple);
+    box-shadow: 0 12px 28px rgba(85, 34, 168, 0.12);
+}
+
+.cloud-page .tip-card:hover .tip-icon {
+    background: rgba(121, 66, 216, 0.15);
+    color: var(--cloud-purple-dark);
+}
+
+.cloud-page .bottom-banner {
+    background:
+        radial-gradient(circle at 85% 50%, rgba(121, 66, 216, 0.3), transparent 32%),
+        var(--navy);
+}
+
+.cloud-page .bottom-banner a:hover {
+    border-color: var(--cloud-purple);
+    background: var(--cloud-purple);
+}
+
+.cloud-page .bottom-banner .arrow-icon,
+.cloud-page .bottom-banner a:hover .arrow-icon {
+    color: var(--white);
+}
+
+.cloud-page .footer .footer-column a::after {
+    background: var(--white);
+}
