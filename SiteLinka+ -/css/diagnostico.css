@@ -574,13 +574,22 @@ header.header .navigation {
     transform: translateX(-50%);
 }
 
+@media (max-width: 1100px) {
+    .diagnostic-header-page .navigation,
+    header.header .navigation {
+        position: static;
+        left: auto;
+        transform: none;
+    }
+}
+
 @media (max-width: 900px) {
     .diagnostico-linka {
         padding: 50px 20px 70px;
     }
 
     .linka-wrap {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         gap: 38px;
     }
 
@@ -689,6 +698,10 @@ header.header .navigation {
     .diagnostico-linka {
         min-height: auto;
         padding-inline: 16px;
+    }
+
+    .areas {
+        grid-template-columns: 1fr;
     }
 
     .linka-intro h1 {

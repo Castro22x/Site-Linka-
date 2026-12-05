@@ -1,0 +1,128 @@
+@import url("./cloud.css");
+
+.blue-article-page {
+    --security-orange: #0878e8;
+    --security-orange-dark: #005bb8;
+    --security-orange-light: #78c5ff;
+    --security-orange-soft: #eaf5ff;
+    --page: #ffffff;
+}
+
+.blue-article-page .header,
+.blue-article-page .footer {
+    background: var(--navy);
+}
+
+.blue-article-page .header.is-scrolled {
+    background: var(--white);
+    box-shadow: 0 8px 24px rgba(0, 132, 255, 0.16);
+}
+
+.blue-article-page .header::after,
+.blue-article-page .footer::before {
+    background: linear-gradient(90deg, transparent, rgba(0, 132, 255, 0.35) 25%, #0084ff 50%, rgba(0, 132, 255, 0.55) 75%, transparent);
+    background-size: 200% 100%;
+    animation: security-line-flow 4s linear infinite;
+}
+
+.blue-article-page .header.is-scrolled::after {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #78c5ff 25%, #0878e8 50%, #78c5ff 75%, transparent);
+    background-size: 200% 100%;
+    animation: security-line-flow 4s linear infinite;
+}
+
+.blue-article-page .header.is-scrolled .navigation a::after,
+.blue-article-page .header.is-scrolled .navigation a:hover::after,
+.blue-article-page .header.is-scrolled .navigation a:focus-visible::after,
+.blue-article-page .header.is-scrolled .navigation a[aria-current="page"]::after {
+    background: var(--blue);
+}
+
+.blue-article-page .navigation a::after {
+    background: var(--white);
+}
+
+.blue-article-page .navigation a[aria-current="page"]::after {
+    transform: scaleX(1);
+}
+
+.blue-article-page .btn-diagnostico,
+.blue-article-page .footer-button {
+    background: var(--blue);
+}
+
+.blue-article-page .btn-diagnostico:hover,
+.blue-article-page .footer-button:hover {
+    border-color: #005bb8;
+    background: #005bb8;
+}
+
+.blue-article-page .article-hero {
+    background: var(--navy);
+}
+
+.blue-article-page .article-hero-image {
+    position: absolute;
+    z-index: 0;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 45%;
+}
+
+.blue-article-page .article-hero::before {
+    z-index: 1;
+    background: linear-gradient(90deg, rgba(0, 17, 45, 0.94), rgba(0, 17, 45, 0.76) 48%, rgba(0, 17, 45, 0.12));
+}
+
+.blue-article-page .hero-content {
+    z-index: 2;
+}
+
+.blue-article-page .tips {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.blue-article-page .tip-card:hover {
+    border-color: var(--blue);
+    box-shadow: 0 12px 28px rgba(0, 91, 184, 0.12);
+}
+
+.blue-article-page .tip-card:hover .tip-icon {
+    background: var(--security-orange-soft);
+    color: var(--security-orange-dark);
+}
+
+.blue-article-page .sidebar .popular-item .popular-copy small {
+    color: var(--blue);
+}
+
+.blue-article-page .bottom-banner {
+    background:
+        linear-gradient(90deg, rgba(0, 17, 45, 0.86), rgba(0, 17, 45, 0.35)),
+        url("../img/globo.png") center / cover no-repeat,
+        var(--navy);
+}
+
+.blue-article-page .bottom-banner a:hover {
+    border-color: var(--blue);
+    background: var(--blue);
+}
+
+.blue-article-page .footer-column a::after {
+    background: var(--blue-bright);
+}
+
+@media (max-width: 950px) {
+    .blue-article-page .tips {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 440px) {
+    .blue-article-page .tips {
+        grid-template-columns: 1fr;
+    }
+}
