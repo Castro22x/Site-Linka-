@@ -1185,3 +1185,78 @@ a:focus-visible {
 .header.is-scrolled .navigation a[aria-current="page"]::after {
     background: var(--security-orange);
 }
+
+
+/* RESPONSIVIDADE TABLET A7 E A7 LITE */
+@media (min-width: 701px) and (max-width: 1024px) {
+
+    /* BANNER SUPERIOR */
+    .article-hero {
+        min-height: 400px;
+    }
+
+    .hero-content {
+        padding-block: 48px;
+    }
+
+    .article-hero h1 {
+        max-width: 700px;
+        font-size: clamp(34px, 4.5vw, 46px);
+    }
+
+    /* BANNER INFERIOR */
+    .bottom-banner {
+        padding-block: 55px;
+    }
+
+    .bottom-banner h2 {
+        font-size: clamp(28px, 3.5vw, 38px);
+    }
+
+    .bottom-banner p {
+        max-width: 650px;
+        font-size: 15px;
+    }
+
+    /* FOOTER */
+    .footer-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 36px 32px;
+        padding: 50px 36px;
+    }
+
+    .footer-brand,
+    .footer-column,
+    .footer-contact {
+        min-width: 0;
+    }
+
+    .footer-brand p {
+        font-size: 15px;
+    }
+
+    .footer-column a {
+        overflow-wrap: anywhere;
+    }
+
+    .footer-contact p {
+        max-width: 100%;
+    }
+
+    .footer-button {
+        max-width: 100%;
+    }
+
+    .footer-bottom-container {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        padding: 20px 30px;
+        text-align: center;
+    }
+
+    .footer-bottom-container > div {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}

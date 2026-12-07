@@ -314,3 +314,106 @@
     transform: scaleX(1) !important;
     opacity: 1;
 }
+
+
+
+/* RESPONSIVIDADE TABLET - CONECTIVIDADE */
+@media (min-width: 701px) and (max-width: 1024px) {
+
+    .connectivity-page .article-hero {
+        min-height: 390px;
+        background-position: center;
+    }
+
+    .connectivity-page .hero-content {
+        padding: 45px 35px;
+        max-width: 100%;
+    }
+
+    .connectivity-page .article-hero h1 {
+        max-width: 650px;
+        font-size: clamp(32px, 4vw, 44px);
+    }
+
+    .connectivity-page .page-content {
+        grid-template-columns: minmax(0, 1fr) 260px;
+        gap: 28px;
+        padding-inline: 24px;
+    }
+
+    .connectivity-page .sidebar {
+        min-width: 0;
+    }
+
+    .connectivity-page .info-graphic {
+        grid-template-columns: 110px minmax(0, 1fr);
+        gap: 18px;
+    }
+
+    .connectivity-page .graphic-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .connectivity-page .tips {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .connectivity-page .bottom-banner {
+        width: calc(100% - 48px);
+        margin-inline: auto;
+        padding: 45px 35px;
+    }
+
+    /* FOOTER */
+    .connectivity-page .footer-container {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 35px 28px;
+        padding: 48px 35px;
+        min-height: auto;
+    }
+
+    .connectivity-page .footer-brand,
+    .connectivity-page .footer-column,
+    .connectivity-page .footer-contact {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .connectivity-page .footer-column a {
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+
+    .connectivity-page .footer-bottom-container {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        padding: 20px 30px;
+        text-align: center;
+    }
+
+    .connectivity-page .footer-bottom-container > div {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+/* TABLET ESTREITO */
+@media (min-width: 701px) and (max-width: 850px) {
+
+    .connectivity-page .page-content {
+        grid-template-columns: minmax(0, 1fr) 230px;
+        gap: 20px;
+    }
+
+    .connectivity-page .info-graphic {
+        grid-template-columns: 1fr;
+    }
+
+    .connectivity-page .graphic-icon {
+        border-right: 0;
+        border-bottom: 1px solid rgba(255,255,255,.3);
+        padding-bottom: 15px;
+    }
+}

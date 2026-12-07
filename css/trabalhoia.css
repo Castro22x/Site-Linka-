@@ -1068,3 +1068,135 @@ a:focus-visible {
         transition: none;
     }
 }
+
+
+/* RESPONSIVIDADE TABLET - TRABALHO COM IA */
+@media (min-width: 701px) and (max-width: 1024px) {
+
+    .container {
+        width: calc(100% - 48px);
+    }
+
+    /* BANNER */
+    .article-hero {
+        min-height: 390px;
+    }
+
+    .article-hero-image {
+        object-position: center;
+    }
+
+    .hero-content {
+        padding-block: 48px;
+    }
+
+    .article-hero h1 {
+        max-width: 680px;
+        font-size: clamp(34px, 4.5vw, 46px);
+    }
+
+    /* CONTEÚDO */
+    .page-content {
+        grid-template-columns: minmax(0, 1fr) 250px;
+        gap: 28px;
+        padding-block: 45px;
+    }
+
+    .main-content {
+        min-width: 0;
+    }
+
+    .sidebar {
+        min-width: 0;
+    }
+
+    .info-graphic {
+        grid-template-columns: 100px minmax(0, 1fr);
+        gap: 18px;
+        padding: 22px;
+    }
+
+    .graphic-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .tips {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* BANNER FINAL */
+    .bottom-banner {
+        width: calc(100% - 48px);
+        margin-inline: auto;
+        padding: 45px 35px;
+    }
+
+    .bottom-banner h2 {
+        font-size: clamp(27px, 3.5vw, 38px);
+    }
+
+    .bottom-banner p {
+        max-width: 600px;
+    }
+
+    /* FOOTER */
+    .footer-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 35px 28px;
+        padding: 48px 35px;
+        min-height: auto;
+    }
+
+    .footer-brand,
+    .footer-column,
+    .footer-contact {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .footer-column a {
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+
+    .footer-button {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .footer-bottom-container {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        padding: 20px 30px;
+        text-align: center;
+    }
+
+    .footer-bottom-container > div {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+/* TABLET MAIS ESTREITO */
+@media (min-width: 701px) and (max-width: 850px) {
+
+    .page-content {
+        grid-template-columns: minmax(0, 1fr) 220px;
+        gap: 20px;
+    }
+
+    .info-graphic {
+        grid-template-columns: 1fr;
+    }
+
+    .graphic-icon {
+        border-right: 0;
+        border-bottom: 1px solid rgba(255,255,255,.3);
+        padding-bottom: 15px;
+    }
+
+    .tips {
+        grid-template-columns: 1fr;
+    }
+}

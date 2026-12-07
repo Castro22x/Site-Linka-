@@ -236,3 +236,46 @@
         display: none;
     }
 }
+
+
+/* RESPONSIVIDADE DO BANNER CLOUD */
+@media (min-width: 701px) and (max-width: 1024px) {
+
+    .oqcloud-page .bottom-banner {
+        width: calc(100% - 48px);
+        aspect-ratio: 1791 / 440;
+        margin-bottom: 55px;
+    }
+
+    .oqcloud-page .bottom-banner-image {
+        top: -15%;
+        width: 100%;
+        height: auto;
+    }
+
+    .oqcloud-page .bottom-banner > .container {
+        top: 8%;
+        padding-inline: 40px;
+    }
+
+    .oqcloud-page .bottom-banner > .container > span {
+        font-size: 11px;
+    }
+
+    .oqcloud-page .bottom-banner h2 {
+        max-width: 500px;
+        font-size: clamp(20px, 2.6vw, 27px);
+    }
+
+    .oqcloud-page .bottom-banner p {
+        max-width: 450px;
+        font-size: 12px;
+        line-height: 1.4;
+        margin-bottom: 10px;
+    }
+
+    .oqcloud-page .bottom-banner a {
+        padding: 9px 13px;
+        font-size: 12px;
+    }
+}

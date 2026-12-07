@@ -126,3 +126,130 @@
         grid-template-columns: 1fr;
     }
 }
+
+
+/* RESPONSIVIDADE TABLET - ARTIGO AZUL */
+@media (min-width: 701px) and (max-width: 1024px) {
+
+    /* BANNER PRINCIPAL */
+    .blue-article-page .article-hero {
+        min-height: 390px;
+    }
+
+    .blue-article-page .article-hero-image {
+        object-position: center 45%;
+    }
+
+    .blue-article-page .article-hero::before {
+        background: linear-gradient(
+            90deg,
+            rgba(0, 17, 45, 0.94),
+            rgba(0, 17, 45, 0.72) 60%,
+            rgba(0, 17, 45, 0.25)
+        );
+    }
+
+    .blue-article-page .hero-content {
+        padding: 45px 35px;
+    }
+
+    .blue-article-page .article-hero h1 {
+        max-width: 680px;
+        font-size: clamp(34px, 4.4vw, 46px);
+    }
+
+    /* CONTEÚDO */
+    .blue-article-page .page-content {
+        grid-template-columns: minmax(0, 1fr) 250px;
+        gap: 28px;
+        padding-inline: 24px;
+    }
+
+    .blue-article-page .tips {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .blue-article-page .info-graphic {
+        grid-template-columns: 100px minmax(0, 1fr);
+        gap: 18px;
+    }
+
+    .blue-article-page .graphic-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* BANNER FINAL */
+    .blue-article-page .bottom-banner {
+        width: calc(100% - 48px);
+        margin-inline: auto;
+        padding: 45px 35px;
+        background-position: center;
+        background-size: cover;
+    }
+
+    .blue-article-page .bottom-banner h2 {
+        max-width: 600px;
+        font-size: clamp(27px, 3.5vw, 38px);
+    }
+
+    .blue-article-page .bottom-banner p {
+        max-width: 580px;
+    }
+
+    /* FOOTER */
+    .blue-article-page .footer-container {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 35px 28px;
+        padding: 48px 35px;
+        min-height: auto;
+    }
+
+    .blue-article-page .footer-brand,
+    .blue-article-page .footer-column,
+    .blue-article-page .footer-contact {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .blue-article-page .footer-column a {
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+
+    .blue-article-page .footer-bottom-container {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        padding: 20px 30px;
+        text-align: center;
+    }
+
+    .blue-article-page .footer-bottom-container > div {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+/* TABLET ESTREITO */
+@media (min-width: 701px) and (max-width: 850px) {
+
+    .blue-article-page .page-content {
+        grid-template-columns: minmax(0, 1fr) 220px;
+        gap: 20px;
+    }
+
+    .blue-article-page .info-graphic {
+        grid-template-columns: 1fr;
+    }
+
+    .blue-article-page .graphic-icon {
+        border-right: 0;
+        border-bottom: 1px solid rgba(255,255,255,.3);
+        padding-bottom: 15px;
+    }
+
+    .blue-article-page .tips {
+        grid-template-columns: 1fr;
+    }
+}
