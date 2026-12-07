@@ -204,6 +204,50 @@
     transition: color 0.2s ease, opacity 0.2s ease;
 }
 
+.footer-socials {
+    display: flex;
+    gap: 18px;
+    margin-top: 24px;
+}
+
+.footer-socials a {
+    width: 56px;
+    height: 56px;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.06);
+    color: #ffffff;
+    transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.footer-socials svg {
+    width: 30px;
+    height: 30px;
+    fill: currentColor;
+}
+
+.footer-socials svg rect,
+.footer-socials svg circle:not(.footer-social-dot) {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+}
+
+.footer-socials a:hover,
+.footer-socials a:focus-visible {
+    border-color: rgba(255, 255, 255, 0.95);
+    background: rgba(255, 255, 255, 0.16);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+    transform: translateY(-3px);
+}
+
+.footer-socials a:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 3px;
+}
+
 .connectivity-page .footer-column a::after {
     transition: transform 0.2s ease;
 }
@@ -223,6 +267,12 @@
 
 .connectivity-page .meta i {
     background: var(--connectivity-green);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .footer-socials a {
+        transition: none;
+    }
 }
 
 /* Animações exclusivas da página de Conectividade */

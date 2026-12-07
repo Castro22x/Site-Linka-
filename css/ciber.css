@@ -680,6 +680,50 @@ a:focus-visible {
     line-height: 1.6;
 }
 
+.footer-socials {
+    display: flex;
+    gap: 18px;
+    margin-top: 24px;
+}
+
+.footer-socials a {
+    width: 56px;
+    height: 56px;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.06);
+    color: #ffffff;
+    transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.footer-socials svg {
+    width: 30px;
+    height: 30px;
+    fill: currentColor;
+}
+
+.footer-socials svg rect,
+.footer-socials svg circle:not(.footer-social-dot) {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+}
+
+.footer-socials a:hover,
+.footer-socials a:focus-visible {
+    border-color: rgba(255, 255, 255, 0.95);
+    background: rgba(255, 255, 255, 0.16);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+    transform: translateY(-3px);
+}
+
+.footer-socials a:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 3px;
+}
+
 .footer-tag {
     display: inline-flex;
     align-items: center;
@@ -692,6 +736,12 @@ a:focus-visible {
     color: var(--white);
     font-size: 12px;
     font-weight: 600;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .footer-socials a {
+        transition: none;
+    }
 }
 
 .footer-tag i {
@@ -937,6 +987,12 @@ a:focus-visible {
         flex-direction: column;
         justify-content: center;
         padding: 18px 24px;
+    }
+}
+
+@media (max-width: 767px) {
+    .tips {
+        grid-template-columns: 1fr;
     }
 }
 
