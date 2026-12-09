@@ -37,7 +37,7 @@ a {
 
 /* Centraliza o conteudo e limita a largura em telas grandes. */
 .container {
-    width: calc(100% - 64px);
+    width: 73%;
     max-width: var(--content-width);
     margin: 0 auto;
 }
@@ -408,18 +408,6 @@ a {
     }
 }
 
-@media (min-width: 901px) and (max-width: 1023px) {
-    .structure-stats {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-}
-
-@media (max-width: 767px) {
-    .structure-stats {
-        grid-template-columns: 1fr;
-    }
-}
-
 @media (max-width: 520px) {
     .structure-content {
         width: 88%;
@@ -427,6 +415,10 @@ a {
 
     .structure h2 {
         font-size: 28px;
+    }
+
+    .structure-stats {
+        grid-template-columns: 1fr;
     }
 
     .stat strong {
@@ -472,24 +464,9 @@ a {
 
 .solutions-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: clamp(20px, 5vw, 88px);
+    grid-template-columns: repeat(3, 1fr);
+    gap: 88px;
     margin-top: 100px;
-}
-
-@media (min-width: 768px) and (max-width: 1023px) {
-    .solutions-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 28px;
-    }
-}
-
-@media (max-width: 767px) {
-    .solutions-grid {
-        grid-template-columns: 1fr;
-        gap: 24px;
-        margin-top: 48px;
-    }
 }
 
 /* CARD */
@@ -790,22 +767,8 @@ a {
 
 .blog-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: clamp(20px, 3.5vw, 44px);
-}
-
-@media (min-width: 768px) and (max-width: 1023px) {
-    .blog-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 24px;
-    }
-}
-
-@media (max-width: 767px) {
-    .blog-grid {
-        grid-template-columns: 1fr;
-        gap: 24px;
-    }
+    grid-template-columns: repeat(3, 1fr);
+    gap: 44px;
 }
 
 .blog-card {
@@ -922,29 +885,6 @@ a {
         padding: 10px 12px;
         font-size: 13px;
     }
-
-    .hero {
-        min-height: clamp(680px, calc(100svh - 92px), 900px);
-        background-image:
-            linear-gradient(90deg,
-                rgba(0, 12, 35, 0.5) 0%,
-                rgba(0, 12, 35, 0.28) 54%,
-                rgba(0, 12, 35, 0.08) 100%),
-            url('../img/mulher 2.jpg');
-        background-position: center center;
-    }
-
-    .hero-content {
-        width: calc(100% - 64px);
-    }
-
-    .hero-text {
-        max-width: 540px;
-    }
-
-    .hero h1 {
-        font-size: clamp(38px, 5.2vw, 50px);
-    }
 }
 
 @media (max-width: 900px) {
@@ -1025,8 +965,7 @@ a {
     }
 
     .hero {
-        min-height: min(760px, max(620px, calc(100svh - 77px)));
-        background-position: 50% center;
+        background-position: 62% center;
     }
 
     .hero-content {
@@ -1071,31 +1010,6 @@ a {
     }
 }
 
-@media (min-width: 561px) and (max-width: 700px) {
-    .hero-content {
-        width: calc(100% - 40px);
-    }
-
-    .hero-text {
-        max-width: 560px;
-    }
-
-    .hero h1 {
-        font-size: clamp(34px, 7vw, 46px);
-    }
-
-    .hero-buttons {
-        flex-wrap: wrap;
-        gap: 14px;
-    }
-
-    .btn-outline,
-    .btn-primary {
-        padding: 12px 16px;
-        font-size: clamp(14px, 2.4vw, 17px);
-    }
-}
-
 /* ---------------- Seção Contato ---------------- */
 
 .contact {
@@ -1103,7 +1017,7 @@ a {
     padding: 70px 24px 90px;
 }
 
-.contact>h2 {
+.contact > h2 {
     color: #0878e8;
     font-size: 40px;
     line-height: 1;
@@ -1137,7 +1051,7 @@ a {
     color: #0878e8;
 }
 
-.contact-copy>p {
+.contact-copy > p {
     color: #5a6680;
     font-size: 19px;
     line-height: 1.55;
@@ -1372,7 +1286,7 @@ a {
         padding: 50px 16px 60px;
     }
 
-    .contact>h2 {
+    .contact > h2 {
         font-size: 30px;
         margin-bottom: 45px;
     }
@@ -1381,7 +1295,7 @@ a {
         font-size: 36px;
     }
 
-    .contact-copy>p {
+    .contact-copy > p {
         font-size: 16px;
     }
 
@@ -1407,11 +1321,11 @@ a {
     left: 0;
     height: 5px;
     background: linear-gradient(90deg,
-            transparent 0%,
-            #0878dc 18%,
-            #0084ff 50%,
-            #0878dc 82%,
-            transparent 100%);
+        transparent 0%,
+        #0878dc 18%,
+        #0084ff 50%,
+        #0878dc 82%,
+        transparent 100%);
     background-size: 200% 100%;
     animation: blue-line-flow 4s linear infinite;
 }
@@ -1451,50 +1365,6 @@ a {
     max-width: 390px;
     font-size: 20px;
     line-height: 1.5;
-}
-
-.footer-socials {
-    display: flex;
-    gap: 18px;
-    margin-top: 24px;
-}
-
-.footer-socials a {
-    width: 56px;
-    height: 56px;
-    display: grid;
-    place-items: center;
-    border: 1px solid rgba(255, 255, 255, 0.55);
-    border-radius: 14px;
-    background: rgba(255, 255, 255, 0.06);
-    color: #ffffff;
-    transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
-}
-
-.footer-socials svg {
-    width: 30px;
-    height: 30px;
-    fill: currentColor;
-}
-
-.footer-socials svg rect,
-.footer-socials svg circle:not(.footer-social-dot) {
-    fill: none;
-    stroke: currentColor;
-    stroke-width: 2;
-}
-
-.footer-socials a:hover,
-.footer-socials a:focus-visible {
-    border-color: rgba(255, 255, 255, 0.95);
-    background: rgba(255, 255, 255, 0.16);
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
-    transform: translateY(-3px);
-}
-
-.footer-socials a:focus-visible {
-    outline: 2px solid #ffffff;
-    outline-offset: 3px;
 }
 
 .footer-tag {
@@ -1608,13 +1478,13 @@ a {
     white-space: nowrap;
 }
 
-.footer-bottom-container>div {
+.footer-bottom-container > div {
     display: flex;
     align-items: center;
     gap: 24px;
 }
 
-.footer-bottom-container>div span {
+.footer-bottom-container > div span {
     width: 1px;
     height: 18px;
     display: block;
@@ -1683,7 +1553,7 @@ a {
         white-space: normal;
     }
 
-    .footer-bottom-container>div {
+    .footer-bottom-container > div {
         flex-wrap: wrap;
         justify-content: center;
         gap: 12px;
@@ -1703,10 +1573,6 @@ a {
         width: 100%;
     }
 
-    .footer-socials {
-        margin-top: 20px;
-    }
-
     .footer-button {
         width: 100%;
     }
@@ -1714,12 +1580,6 @@ a {
     .footer-bottom-container {
         flex-direction: column;
         padding: 16px;
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .footer-socials a {
-        transition: none;
     }
 }
 
@@ -1796,256 +1656,5 @@ a {
 
     to {
         background-position: -100% 0;
-    }
-}
-
-
-/* RESPONSIVIDADE TABLET A7 E A7 LITE */
-@media (min-width: 561px) and (max-width: 1024px) {
-
-    /* BANNER PRINCIPAL */
-    .hero {
-        min-height: clamp(500px, calc(100svh - 90px), 780px);
-        background-position: 58% center;
-    }
-
-    .hero-content {
-        width: calc(100% - 64px);
-    }
-
-    .hero-text {
-        max-width: 520px;
-        transform: none;
-    }
-
-    .categories {
-        font-size: 16px;
-        padding: 10px 18px;
-        gap: 10px;
-    }
-
-    .hero h1 {
-        font-size: clamp(34px, 4.5vw, 44px);
-    }
-
-    .hero p {
-        font-size: 18px;
-    }
-
-    .hero-buttons {
-        gap: 18px;
-        flex-wrap: wrap;
-    }
-
-    .btn-outline,
-    .btn-primary {
-        font-size: 16px;
-        padding: 12px 18px;
-    }
-
-    /* FOOTER */
-    .footer-container {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 40px 32px;
-        min-height: auto;
-        padding: 55px 40px;
-    }
-
-    .footer-brand,
-    .footer-column,
-    .footer-contact {
-        width: 100%;
-        min-width: 0;
-        flex-shrink: 1;
-    }
-
-    .footer-brand p {
-        font-size: 17px;
-    }
-
-    .footer-column a {
-        white-space: normal;
-    }
-
-    .footer-contact p {
-        min-height: auto;
-    }
-
-    .footer-button {
-        width: 100%;
-        max-width: 320px;
-        height: 60px;
-        font-size: 14px;
-    }
-
-    .footer-bottom-container {
-        min-height: 88px;
-        padding: 18px 32px;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 14px 24px;
-        text-align: center;
-    }
-
-    .footer-bottom-container p,
-    .footer-bottom-container a {
-        white-space: normal;
-    }
-
-    .footer-bottom-container>div {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 12px;
-    }
-}
-
-/* TABLET EM PÉ */
-@media (min-width: 561px) and (max-width: 700px) {
-
-    .hero {
-        min-height: 650px;
-        background-position: 62% center;
-    }
-
-    .hero-content {
-        width: calc(100% - 40px);
-    }
-
-    .hero h1 {
-        font-size: 34px;
-    }
-
-    .footer-container {
-        padding: 45px 24px;
-        gap: 32px 20px;
-    }
-}
-
-
-/* =========================================
-   FOOTER RESPONSIVO — LINKA+
-========================================= */
-
-/* Desktop e tablet horizontal */
-@media (max-width: 1682px) {
-
-    .footer-container {
-        display: grid;
-        grid-template-columns:
-            minmax(0, 1.35fr)
-            minmax(0, 0.8fr)
-            minmax(0, 0.8fr)
-            minmax(0, 1.2fr);
-
-        padding: 60px clamp(24px, 4vw, 64px);
-        gap: clamp(20px, 3vw, 48px);
-    }
-
-    .footer-brand,
-    .footer-column,
-    .footer-contact {
-        width: 100%;
-        min-width: 0;
-    }
-
-    .footer-brand img {
-        max-width: 100%;
-    }
-
-    .footer-brand p {
-        font-size: clamp(16px, 1.4vw, 20px);
-    }
-
-    .footer-column h3,
-    .footer-contact h3,
-    .footer-column a {
-        white-space: normal;
-    }
-
-    .footer-button {
-        width: 100%;
-        gap: 12px;
-        padding: 0 16px;
-    }
-
-    .footer-tag {
-        max-width: 100%;
-        height: auto;
-        min-height: 46px;
-    }
-
-    .footer-bottom-container {
-        padding: 0 clamp(24px, 4vw, 64px);
-        gap: 20px;
-    }
-}
-
-
-/* Tablets menores */
-@media (max-width: 1100px) {
-
-    .footer-container {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 40px;
-        min-height: 0;
-    }
-}
-
-
-/* Tablet vertical */
-@media (max-width: 900px) {
-
-    .footer-container {
-        padding: 60px 24px;
-    }
-
-    .footer-bottom-container {
-        padding: 20px 24px;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 12px;
-        text-align: center;
-    }
-
-    .footer-bottom-container p,
-    .footer-bottom-container a {
-        white-space: normal;
-    }
-
-    .footer-bottom-container > div {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 12px;
-    }
-}
-
-
-/* Celulares */
-@media (max-width: 560px) {
-
-    .footer-container {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 38px;
-        padding: 52px 20px;
-    }
-
-    .footer-brand,
-    .footer-column,
-    .footer-contact {
-        width: 100%;
-    }
-
-    .footer-socials {
-        margin-top: 20px;
-    }
-
-    .footer-button {
-        width: 100%;
-    }
-
-    .footer-bottom-container {
-        flex-direction: column;
-        padding: 16px;
     }
 }

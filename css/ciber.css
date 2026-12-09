@@ -680,50 +680,6 @@ a:focus-visible {
     line-height: 1.6;
 }
 
-.footer-socials {
-    display: flex;
-    gap: 18px;
-    margin-top: 24px;
-}
-
-.footer-socials a {
-    width: 56px;
-    height: 56px;
-    display: grid;
-    place-items: center;
-    border: 1px solid rgba(255, 255, 255, 0.55);
-    border-radius: 14px;
-    background: rgba(255, 255, 255, 0.06);
-    color: #ffffff;
-    transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
-}
-
-.footer-socials svg {
-    width: 30px;
-    height: 30px;
-    fill: currentColor;
-}
-
-.footer-socials svg rect,
-.footer-socials svg circle:not(.footer-social-dot) {
-    fill: none;
-    stroke: currentColor;
-    stroke-width: 2;
-}
-
-.footer-socials a:hover,
-.footer-socials a:focus-visible {
-    border-color: rgba(255, 255, 255, 0.95);
-    background: rgba(255, 255, 255, 0.16);
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
-    transform: translateY(-3px);
-}
-
-.footer-socials a:focus-visible {
-    outline: 2px solid #ffffff;
-    outline-offset: 3px;
-}
-
 .footer-tag {
     display: inline-flex;
     align-items: center;
@@ -736,12 +692,6 @@ a:focus-visible {
     color: var(--white);
     font-size: 12px;
     font-weight: 600;
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .footer-socials a {
-        transition: none;
-    }
 }
 
 .footer-tag i {
@@ -990,12 +940,6 @@ a:focus-visible {
     }
 }
 
-@media (max-width: 767px) {
-    .tips {
-        grid-template-columns: 1fr;
-    }
-}
-
 /* 12. Ajustes para telas estreitas e movimento reduzido */
 @media (max-width: 440px) {
     .meta {
@@ -1184,79 +1128,4 @@ a:focus-visible {
 .header.is-scrolled .navigation a:focus-visible::after,
 .header.is-scrolled .navigation a[aria-current="page"]::after {
     background: var(--security-orange);
-}
-
-
-/* RESPONSIVIDADE TABLET A7 E A7 LITE */
-@media (min-width: 701px) and (max-width: 1024px) {
-
-    /* BANNER SUPERIOR */
-    .article-hero {
-        min-height: 400px;
-    }
-
-    .hero-content {
-        padding-block: 48px;
-    }
-
-    .article-hero h1 {
-        max-width: 700px;
-        font-size: clamp(34px, 4.5vw, 46px);
-    }
-
-    /* BANNER INFERIOR */
-    .bottom-banner {
-        padding-block: 55px;
-    }
-
-    .bottom-banner h2 {
-        font-size: clamp(28px, 3.5vw, 38px);
-    }
-
-    .bottom-banner p {
-        max-width: 650px;
-        font-size: 15px;
-    }
-
-    /* FOOTER */
-    .footer-container {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 36px 32px;
-        padding: 50px 36px;
-    }
-
-    .footer-brand,
-    .footer-column,
-    .footer-contact {
-        min-width: 0;
-    }
-
-    .footer-brand p {
-        font-size: 15px;
-    }
-
-    .footer-column a {
-        overflow-wrap: anywhere;
-    }
-
-    .footer-contact p {
-        max-width: 100%;
-    }
-
-    .footer-button {
-        max-width: 100%;
-    }
-
-    .footer-bottom-container {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 15px;
-        padding: 20px 30px;
-        text-align: center;
-    }
-
-    .footer-bottom-container > div {
-        flex-wrap: wrap;
-        justify-content: center;
-    }
 }
